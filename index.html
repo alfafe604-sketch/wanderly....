@@ -7,23 +7,53 @@
 <link rel="stylesheet" href="style.css">
 </head>
 
+
+
 <body>
 
+</button>
+<button onclick="showWelcome()">Welcome Message</button>
 <header>
+
     <h1> Wanderly</h1>
+<button onclick="darkMode()"> Dark modeðŸŒ™</button>
 
     <nav>
         <a href="index.html">Home</a>
         <a href="destinations.html">Destinations</a>
         <a href="contact.html">Contact Us</a>
     </nav>
-</header>
 
 <section class="hero">
     <h2>Explore The World Your Way</h2>
     <p>Discover amazing places and unforgettable experiences.</p>
 </section>
+<h2>Travel Budget Calculator</h2>
 
+<label>Number of Days:</label>
+<input type="number" id="days">
+
+<br><br>
+
+<label>Daily Budget:</label>
+<input type="number" id="daily">
+
+<br><br>
+
+<button onclick="calculateBudget()">Calculate</button>
+
+<p id="result"></p>
+<h2>Random Destination</h2>
+
+<button onclick="suggestDestination()">
+Suggest Destination
+</button>
+
+<br><br>
+
+<img id="cityImage" src="" width="400">
+
+<p id="destination"></p>
 <section class="cards">
 
     <div class="card">
@@ -47,8 +77,11 @@
 </section>
 
 <footer>
-    <p>© 2026 Wanderly Tourism Guide</p>
+    <p>2026 Wanderly Tourism Guide</p>
 </footer>
+
+<script src="script.js"></script>
+
 
 </body>
 </html>
